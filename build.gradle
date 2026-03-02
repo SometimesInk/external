@@ -1,0 +1,23 @@
+apply plugin: 'java'
+apply plugin: 'application'
+
+mainClassName = 'com.ink.external.External'
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+
+repositories {
+  mavenCentral()
+}
+
+dependencies {
+  compile files('libs/lanterna-3.1.1.jar')
+
+  compile 'io.github.lukehutch:fast-classpath-scanner:2.21'
+}
+
+sourceSets {
+  main {
+    compileClasspath += files('libs/lanterna-3.1.1.jar')
+    runtimeClasspath += files('libs/lanterna-3.1.1.jar')
+  }
+}

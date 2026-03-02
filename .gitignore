@@ -1,0 +1,11 @@
+.gradle
+build/
+.settings
+bin
+.classpath
+.project
+*.class
+!gradle-app.jar
+
+hs_err_pid*
+replay_pid*
